@@ -2,26 +2,29 @@ plugins {
     alias(libs.plugins.android.application)
 }
 
+val javaVersion: Int = providers.gradleProperty("anmera.javaVersion").get().toInt()
+
 android {
     namespace = "io.github.dashygo097.anmera.samples.hello"
-    compileSdk = 35
+    compileSdk = providers.gradleProperty("anmera.compileSdk").get().toInt()
 
     defaultConfig {
         applicationId = "io.github.dashygo097.anmera.samples.hello"
-        minSdk = 24
-        targetSdk = 35
-        versionCode = 1
-        versionName = "1.0.0"
+        minSdk = providers.gradleProperty("anmera.minSdk").get().toInt()
+        targetSdk = providers.gradleProperty("anmera.targetSdk").get().toInt()
+        versionCode = providers.gradleProperty("anmera.appVersionCode").get().toInt()
+        versionName = providers.gradleProperty("anmera.appVersionName").get()
     }
 
     compileOptions {
-        sourceCompatibility = JavaVersion.VERSION_17
-        targetCompatibility = JavaVersion.VERSION_17
+        val compatibility: JavaVersion = JavaVersion.toVersion(javaVersion)
+        sourceCompatibility = compatibility
+        targetCompatibility = compatibility
     }
 }
 
 kotlin {
-    jvmToolchain(17)
+    jvmToolchain(javaVersion)
 }
 
 tasks.withType<Test>().configureEach {

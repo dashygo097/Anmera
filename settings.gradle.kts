@@ -23,5 +23,5 @@ rootProject.name = "Anmera"
 // Libraries
 include("anmera")
 
-// Samplers
+// Samples
 include("samples:hello")
