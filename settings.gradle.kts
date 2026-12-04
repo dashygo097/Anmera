@@ -24,4 +24,4 @@ rootProject.name = "Anmera"
 include("anmera")
 
 // Samples
-include("samples:hello")
+include("app:hello")

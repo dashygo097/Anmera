@@ -1,4 +1,4 @@
-package io.github.dashygo097.anmera.samples.hello
+package io.github.dashygo097.anmera.app.hello
 
 import android.app.Activity
 import android.os.Bundle
