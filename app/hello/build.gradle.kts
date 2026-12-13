@@ -5,11 +5,11 @@ plugins {
 val javaVersion: Int = providers.gradleProperty("anmera.javaVersion").get().toInt()
 
 android {
-    namespace = "org.anmera.app.hello"
+    namespace = "anmera.app.hello"
     compileSdk = providers.gradleProperty("anmera.compileSdk").get().toInt()
 
     defaultConfig {
-        applicationId = "org.anmera.app.hello"
+        applicationId = "anmera.app.hello"
         minSdk = providers.gradleProperty("anmera.minSdk").get().toInt()
         targetSdk = providers.gradleProperty("anmera.targetSdk").get().toInt()
         versionCode = providers.gradleProperty("anmera.appVersionCode").get().toInt()

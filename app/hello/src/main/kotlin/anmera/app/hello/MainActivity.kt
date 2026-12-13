@@ -1,4 +1,4 @@
-package org.anmera.app.hello
+package anmera.app.hello
 
 import android.app.Activity
 import android.os.Bundle

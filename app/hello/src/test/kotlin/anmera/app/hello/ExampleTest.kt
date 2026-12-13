@@ -1,4 +1,4 @@
-package io.github.dashygo097.anmera.samples.hello
+package anmera.app.hello
 
 import org.junit.jupiter.api.Test
 import org.junit.jupiter.api.Assertions.assertEquals
